@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Integrated Web App</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to the Integrated App</h1>
+        <nav>
+            <button id="job-tab">Job Portal</button>
+            <button id="class-tab">Classes</button>
+            <button id="workspace-tab">Workspace</button>
+        </nav>
+    </header>
+    
+    <main id="content">
+        <!-- Job Portal Section -->
+        <section id="job-portal" class="tab-content">
+            <h2>Job Portal</h2>
+            <form id="job-form">
+                <input type="text" id="job-title" placeholder="Job Title" required>
+                <textarea id="job-desc" placeholder="Description"></textarea>
+                <button type="submit">Post Job</button>
+            </form>
+            <ul id="job-list"></ul>
+        </section>
+        
+        <!-- Classes Section -->
+        <section id="classes" class="tab-content" style="display:none;">
+            <h2>Classes</h2>
+            <form id="class-form">
+                <input type="text" id="class-name" placeholder="Class Name" required>
+                <textarea id="class-content" placeholder="Class Content"></textarea>
+                <button type="submit">Create Class</button>
+            </form>
+            <ul id="class-list"></ul>
+        </section>
+        
+        <!-- Workspace Section -->
+        <section id="workspace" class="tab-content" style="display:none;">
+            <h2>Workspace</h2>
+            <form id="task-form">
+                <input type="text" id="task-name" placeholder="Task Name" required>
+                <textarea id="task-desc" placeholder="Description"></textarea>
+                <button type="submit">Add Task</button>
+            </form>
+            <ul id="task-list"></ul>
+        </section>
+    </main>
+    
+    <script src="/static/script.js"></script>
+</body>
+</html>
